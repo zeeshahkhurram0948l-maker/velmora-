@@ -3,192 +3,481 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Velmora | Your Vision, Our Innovation</title>
-<meta name="description" content="Welcome to Velmora. Discover modern solutions, creative ideas and digital innovation.">
+
+<title>Velmora | Pakistani Fashion Boutique</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;600;700&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+
 <style>
+:root {
+  --pink: #f6e6e5;
+  --rose: #b76e79;
+  --cream: #fffaf5;
+  --gold: #b69a65;
+  --dark: #33252a;
+}
+
 * {
   margin: 0;
   padding: 0;
   box-sizing: border-box;
+}
+
+html {
   scroll-behavior: smooth;
 }
+
 body {
-  font-family: Arial, sans-serif;
-  background: #0b1020;
-  color: #fff;
+  background: var(--cream);
+  color: var(--dark);
+  font-family: 'Poppins', sans-serif;
 }
+
 header {
-  padding: 22px 8%;
+  background: #fff;
+  padding: 18px 7%;
   display: flex;
   justify-content: space-between;
   align-items: center;
-  background: #10172b;
+  position: sticky;
+  top: 0;
+  z-index: 10;
+  box-shadow: 0 2px 12px #00000008;
 }
+
 .logo {
-  font-size: 28px;
-  font-weight: bold;
-  color: #b9a4ff;
+  font-family: 'Playfair Display', serif;
+  font-size: 29px;
+  color: var(--rose);
+  letter-spacing: 2px;
 }
+
 nav a {
-  color: white;
   text-decoration: none;
-  margin-left: 22px;
-  font-size: 14px;
+  color: var(--dark);
+  margin-left: 20px;
+  font-size: 13px;
 }
-nav a:hover {
-  color: #b9a4ff;
-}
+
 .hero {
-  min-height: 85vh;
-  padding: 80px 8%;
+  min-height: 540px;
   display: flex;
-  flex-direction: column;
-  justify-content: center;
-  background: radial-gradient(circle at top right, #40306e, #0b1020 60%);
+  align-items: center;
+  padding: 70px 8%;
+  background:
+    linear-gradient(90deg, #fffaf5 35%, #fffaf5aa 60%, transparent),
+    url('https://images.unsplash.com/photo-1490481651871-ab68de25d43d?auto=format&fit=crop&w=1400&q=80')
+    center/cover;
 }
-.hero span {
-  color: #b9a4ff;
-  font-size: 16px;
+
+.hero-content {
+  max-width: 550px;
+}
+
+.tag {
+  color: var(--rose);
   letter-spacing: 3px;
+  font-size: 12px;
 }
+
+h1, h2 {
+  font-family: 'Playfair Display', serif;
+}
+
 .hero h1 {
-  font-size: clamp(40px, 7vw, 75px);
-  margin: 25px 0;
-  line-height: 1.1;
+  font-size: clamp(40px, 7vw, 70px);
+  line-height: 1.15;
+  margin: 22px 0;
 }
+
 .hero p {
-  max-width: 600px;
-  color: #c4c8d8;
-  font-size: 18px;
-  line-height: 1.7;
+  line-height: 1.8;
+  color: #66545a;
 }
+
 .btn {
   display: inline-block;
-  margin-top: 30px;
-  padding: 15px 30px;
-  background: #a78bfa;
-  color: #111;
+  background: var(--rose);
+  color: white;
+  padding: 14px 28px;
+  border-radius: 3px;
+  margin-top: 25px;
   text-decoration: none;
-  border-radius: 30px;
-  font-weight: bold;
-  width: fit-content;
+  border: none;
+  cursor: pointer;
+  font-family: inherit;
 }
-section {
-  padding: 80px 8%;
+
+.section {
+  padding: 70px 7%;
 }
-h2 {
-  font-size: 36px;
-  margin-bottom: 20px;
-}
-.about p, .contact p {
-  color: #c4c8d8;
-  line-height: 1.8;
-  max-width: 700px;
-}
-.services {
-  background: #11182a;
-}
-.cards {
-  display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
-  gap: 25px;
-  margin-top: 35px;
-}
-.card {
-  background: #1b2440;
-  padding: 30px;
-  border-radius: 18px;
-  border: 1px solid #343d60;
-}
-.card h3 {
-  color: #b9a4ff;
-  margin-bottom: 15px;
-}
-.card p {
-  color: #c4c8d8;
-  line-height: 1.6;
-}
-footer {
+
+.section-title {
   text-align: center;
-  padding: 30px;
-  color: #929ab5;
-  background: #080c18;
+  margin-bottom: 35px;
 }
+
+.section-title h2 {
+  font-size: 38px;
+  margin-bottom: 12px;
+}
+
+.section-title p {
+  color: #8b777c;
+  font-size: 14px;
+}
+
+.categories {
+  display: flex;
+  justify-content: center;
+  gap: 12px;
+  flex-wrap: wrap;
+  margin-bottom: 35px;
+}
+
+.filter {
+  background: white;
+  color: var(--dark);
+  border: 1px solid #ead6d5;
+  padding: 11px 22px;
+  cursor: pointer;
+  border-radius: 25px;
+}
+
+.filter.active,
+.filter:hover {
+  background: var(--rose);
+  color: white;
+}
+
+.products {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 22px;
+}
+
+.product {
+  background: white;
+  overflow: hidden;
+  border: 1px solid #f0e4e1;
+}
+
+.product img {
+  width: 100%;
+  height: 300px;
+  object-fit: cover;
+  display: block;
+}
+
+.product-info {
+  padding: 18px;
+}
+
+.product-info small {
+  color: var(--rose);
+}
+
+.product-info h3 {
+  font-family: 'Playfair Display', serif;
+  margin: 8px 0;
+  font-size: 19px;
+}
+
+.price {
+  font-weight: 600;
+  margin: 10px 0;
+}
+
+.product button {
+  width: 100%;
+  background: var(--dark);
+  color: white;
+  border: none;
+  padding: 12px;
+  cursor: pointer;
+  margin-top: 8px;
+}
+
+.product button:hover {
+  background: var(--rose);
+}
+
+.banner {
+  background: var(--pink);
+  text-align: center;
+  padding: 65px 20px;
+}
+
+.banner h2 {
+  font-size: 38px;
+  margin: 15px;
+}
+
+.banner p {
+  color: #755b63;
+  line-height: 1.8;
+}
+
+.about {
+  text-align: center;
+  max-width: 750px;
+  margin: auto;
+  line-height: 1.9;
+  color: #735f65;
+}
+
+.contact {
+  background: #f4e5e3;
+  text-align: center;
+}
+
+footer {
+  background: var(--dark);
+  color: white;
+  padding: 30px 7%;
+  text-align: center;
+}
+
+footer p {
+  color: #e7cbd0;
+  font-size: 12px;
+  margin-top: 10px;
+}
+
+.cart {
+  position: fixed;
+  bottom: 20px;
+  right: 20px;
+  z-index: 20;
+  background: #25d366;
+  color: white;
+  border-radius: 30px;
+  padding: 14px 22px;
+  text-decoration: none;
+  box-shadow: 0 5px 20px #0002;
+}
+
+@media(max-width:950px) {
+  .products {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
 @media(max-width:600px) {
   header {
     flex-direction: column;
-    gap: 20px;
+    gap: 12px;
   }
+
   nav a {
-    margin: 0 8px;
+    margin: 0 7px;
+    font-size: 12px;
   }
-  section {
-    padding: 60px 7%;
+
+  .hero {
+    min-height: 450px;
+    background-position: 60% center;
+  }
+
+  .products {
+    gap: 12px;
+  }
+
+  .product img {
+    height: 220px;
+  }
+
+  .product-info {
+    padding: 12px;
+  }
+
+  .product-info h3 {
+    font-size: 16px;
+  }
+
+  .section {
+    padding: 50px 5%;
   }
 }
 </style>
 </head>
+
 <body>
 
 <header>
-  <div class="logo">VELMORA.</div>
+  <div class="logo">VELMORA</div>
+
   <nav>
     <a href="#home">Home</a>
+    <a href="#shop">Shop</a>
     <a href="#about">About</a>
-    <a href="#services">Services</a>
     <a href="#contact">Contact</a>
   </nav>
 </header>
 
-<div class="hero" id="home">
-  <span>WELCOME TO VELMORA</span>
-  <h1>Your Vision.<br>Our Innovation.</h1>
-  <p>
-    Welcome to Velmora — where creativity meets innovation.
-    We believe in building a brighter future through modern
-    ideas, meaningful solutions and limitless possibilities.
-  </p>
-  <a href="#about" class="btn">Discover More →</a>
-</div>
+<section class="hero" id="home">
+  <div class="hero-content">
+    <span class="tag">PAKISTANI FASHION & ELEGANCE</span>
 
-<section class="about" id="about">
-  <h2>About Velmora</h2>
-  <p>
-    Velmora is a modern business brand built around creativity,
-    quality and innovation. Our mission is to deliver meaningful
-    solutions, inspire new ideas and create experiences that matter.
-  </p>
-</section>
+    <h1>Elegance Made<br>Affordable.</h1>
 
-<section class="services" id="services">
-  <h2>What We Do</h2>
-  <div class="cards">
-    <div class="card">
-      <h3>Creative Solutions</h3>
-      <p>Fresh ideas and creative approaches for modern businesses.</p>
-    </div>
-    <div class="card">
-      <h3>Digital Innovation</h3>
-      <p>Exploring digital tools and technologies for a better future.</p>
-    </div>
-    <div class="card">
-      <h3>Quality & Growth</h3>
-      <p>Helping brands move forward with quality and purpose.</p>
-    </div>
+    <p>
+      Discover beautiful Pakistani dresses for every occasion.
+      From everyday lawn to elegant embroidered outfits,
+      find your perfect style at Velmora.
+    </p>
+
+    <a href="#shop" class="btn">Shop Collection →</a>
   </div>
 </section>
 
-<section class="contact" id="contact">
-  <h2>Let's Connect</h2>
-  <p>
-    Have a question or an idea? We would love to hear from you.
-  </p>
-  <a href="mailto:yourbusiness@email.com" class="btn">Contact Us →</a>
+<section class="section" id="shop">
+
+  <div class="section-title">
+    <span class="tag">OUR COLLECTION</span>
+    <h2>Shop Your Style</h2>
+    <p>Beautiful outfits. Affordable prices. Timeless elegance.</p>
+  </div>
+
+  <div class="categories">
+    <button class="filter active" onclick="filterProducts('all',this)">All Dresses</button>
+    <button class="filter" onclick="filterProducts('unstitched',this)">Unstitched</button>
+    <button class="filter" onclick="filterProducts('stitched',this)">Stitched</button>
+    <button class="filter" onclick="filterProducts('formal',this)">Formal Wear</button>
+  </div>
+
+  <div class="products">
+
+    <div class="product" data-category="unstitched">
+      <img src="https://images.unsplash.com/photo-1490481651871-ab68de25d43d?auto=format&fit=crop&w=600&q=80">
+      <div class="product-info">
+        <small>UNSTITCHED • LAWN</small>
+        <h3>Blooming Lawn 2-Piece</h3>
+        <div class="price">Rs. 1,499</div>
+        <button onclick="order('Blooming Lawn 2-Piece','1499')">Order on WhatsApp</button>
+      </div>
+    </div>
+
+    <div class="product" data-category="unstitched">
+      <img src="https://images.unsplash.com/photo-1551232864-3f0890e580d9?auto=format&fit=crop&w=600&q=80">
+      <div class="product-info">
+        <small>UNSTITCHED • LAWN</small>
+        <h3>Floral Lawn 3-Piece</h3>
+        <div class="price">Rs. 1,999</div>
+        <button onclick="order('Floral Lawn 3-Piece','1999')">Order on WhatsApp</button>
+      </div>
+    </div>
+
+    <div class="product" data-category="stitched">
+      <img src="https://images.unsplash.com/photo-1539109136881-3be0616acf4b?auto=format&fit=crop&w=600&q=80">
+      <div class="product-info">
+        <small>STITCHED • CASUAL</small>
+        <h3>Everyday Elegance Suit</h3>
+        <div class="price">Rs. 2,499</div>
+        <button onclick="order('Everyday Elegance Suit','2499')">Order on WhatsApp</button>
+      </div>
+    </div>
+
+    <div class="product" data-category="stitched">
+      <img src="https://images.unsplash.com/photo-1529139574466-a303027c1d8b?auto=format&fit=crop&w=600&q=80">
+      <div class="product-info">
+        <small>STITCHED • EMBROIDERED</small>
+        <h3>Rose Embroidery Suit</h3>
+        <div class="price">Rs. 3,499</div>
+        <button onclick="order('Rose Embroidery Suit','3499')">Order on WhatsApp</button>
+      </div>
+    </div>
+
+    <div class="product" data-category="formal">
+      <img src="https://images.unsplash.com/photo-1515886657613-9f3515b0c78f?auto=format&fit=crop&w=600&q=80">
+      <div class="product-info">
+        <small>FORMAL • CHIFFON</small>
+        <h3>Blush Party Wear</h3>
+        <div class="price">Rs. 4,999</div>
+        <button onclick="order('Blush Party Wear','4999')">Order on WhatsApp</button>
+      </div>
+    </div>
+
+    <div class="product" data-category="formal">
+      <img src="https://images.unsplash.com/photo-1483985988355-763728e1935b?auto=format&fit=crop&w=600&q=80">
+      <div class="product-info">
+        <small>FORMAL • PREMIUM</small>
+        <h3>Velvet Evening Look</h3>
+        <div class="price">Rs. 6,999</div>
+        <button onclick="order('Velvet Evening Look','6999')">Order on WhatsApp</button>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<section class="banner">
+  <span class="tag">FASHION FOR EVERY WOMAN</span>
+  <h2>Look Beautiful.<br>Feel Confident.</h2>
+  <p>Discover your favorite looks without stretching your budget.</p>
+  <a href="#shop" class="btn">Explore Collection</a>
+</section>
+
+<section class="section" id="about">
+  <div class="section-title">
+    <span class="tag">OUR STORY</span>
+    <h2>Welcome to Velmora</h2>
+  </div>
+
+  <div class="about">
+    Velmora is a Pakistani fashion boutique bringing
+    together style, comfort and affordability.
+    We believe every woman deserves to feel beautiful
+    in outfits that match her personality and budget.
+    <br><br>
+    From everyday casual wear to special occasion dresses,
+    we bring fashion closer to you.
+  </div>
+</section>
+
+<section class="section contact" id="contact">
+  <span class="tag">WE ARE HERE FOR YOU</span>
+  <h2 style="margin:15px;font-family:'Playfair Display'">
+    Let's Connect
+  </h2>
+  <p>For orders, sizes and collection details, contact us on WhatsApp.</p>
+
+  <a class="btn" href="https://wa.me/923446098519">
+    Chat With Us on WhatsApp
+  </a>
 </section>
 
 <footer>
-  © 2026 Velmora. All Rights Reserved.
+  <div class="logo">VELMORA</div>
+  <p>Pakistani Fashion • Affordable Elegance</p>
+  <p>© 2026 Velmora Boutique. All Rights Reserved.</p>
 </footer>
+
+<a class="cart" href="https://wa.me/923446098519">
+  🛍 Order Now
+</a>
+
+<script>
+function filterProducts(category,button) {
+  document.querySelectorAll('.filter').forEach(b => b.classList.remove('active'));
+  button.classList.add('active');
+
+  document.querySelectorAll('.product').forEach(product => {
+    if(category === 'all' || product.dataset.category === category) {
+      product.style.display = '';
+    } else {
+      product.style.display = 'none';
+    }
+  });
+}
+
+function order(name,price) {
+  const phone = "+923446098519";
+  const message = "Assalam o Alaikum! I want to order " + name +
+    " for Rs. " + price + " from Velmora Boutique. Please share details.";
+  window.open("https://wa.me/" + phone + "?text=" + encodeURIComponent(message), "_blank");
+}
+</script>
 
 </body>
 </html>
